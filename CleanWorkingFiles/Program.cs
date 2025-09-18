@@ -39,7 +39,6 @@ namespace CleanWorkingFiles
 
                 int scannedDirs = 0, scannedFiles = 0;
 
-                // === Scan directories
                 foreach (var dir in EnumerateDirectoriesSafe(settings.Root))
                 {
                     scannedDirs++;
@@ -54,8 +53,7 @@ namespace CleanWorkingFiles
                         dirsToDelete.Add(dir);
                 }
                 Console.WriteLine($"\rScanning directories... {scannedDirs:N0} (done)");
-
-                // === Scan files
+                
                 foreach (var file in EnumerateFilesSafe(settings.Root))
                 {
                     scannedFiles++;
@@ -99,8 +97,7 @@ namespace CleanWorkingFiles
                     Console.WriteLine("Cancelled.");
                     return 0;
                 }
-
-                // === Delete files
+                
                 Console.WriteLine();
                 Console.Write("Deleting files... 0");
                 int fDel = 0, fFail = 0;
@@ -119,8 +116,7 @@ namespace CleanWorkingFiles
                         }
                     });
                 Console.WriteLine($"\rDeleting files... {fDel}/{totalFiles} (done)");
-
-                // === Delete directories
+                
                 Console.Write("Deleting directories... 0");
                 int dDel = 0, dFail = 0;
                 int totalDirs = dirsToDelete.Count;
