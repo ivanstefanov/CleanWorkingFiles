@@ -1,0 +1,6 @@
+{
+  "root": "C:\\Projects\\old",
+  "directoriesToDelete": [ "bin", "obj", "node_modules", ".vs", ".idea", ".angular", ".cache", ".eslintcache", ".vscode" ],
+  "extensionsToDelete": [ ".log", ".tmp" ],
+  "excludePaths": []
+}
